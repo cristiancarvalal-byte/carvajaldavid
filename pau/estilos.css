@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#equipo,
+#carrera {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin: 20px;
+}
+
+#equipo h2,
+#carrera h2 {
+    margin-top: 0;
+}
